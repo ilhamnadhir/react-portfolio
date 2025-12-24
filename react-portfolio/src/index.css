@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0e0e0e;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+.section {
+  min-height: 100vh;
+  padding: 120px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.section h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.section p {
+  max-width: 600px;
+  opacity: 0.75;
+  line-height: 1.6;
+}
+.project-card {
+  margin-top: 40px;
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.02);
+  transition: transform 0.3s ease, border 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255,255,255,0.2);
+}
+
+.project-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  opacity: 0.7;
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(14,14,14,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  color: white;
+  margin-left: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.nav-links button:hover {
+  opacity: 1;
+}
